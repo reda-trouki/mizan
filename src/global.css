@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+@import 'uniwind';
+
+@theme {
+  --color-clay: #B84A27;
+  --color-clay-bright: #DC6740;
+  --color-majorelle: #183668;
+  --color-indigo-soft: #608CE0;
+  --color-emerald-glaze: #246E53;
+  --color-emerald-bright: #41A37D;
+  --color-brass: #C6923A;
+  --color-cream: #FAF7F0;
+
+  /* React Native needs one family per weight. */
+  --font-sans: 'PlusJakartaSans_400Regular';
+  --font-sans-medium: 'PlusJakartaSans_500Medium';
+  --font-sans-semi: 'PlusJakartaSans_600SemiBold';
+  --font-sans-bold: 'PlusJakartaSans_700Bold';
+  --font-mono: 'SpaceMono_400Regular';
+  --font-mono-bold: 'SpaceMono_700Bold';
+}
+
+@layer theme {
+  :root {
+    @variant light {
+      --color-screen: #F2ECE1;
+      --color-card: #FAF7F0;
+      --color-well: #F2ECE1;
+      --color-hairline: #E1D9C8;
+      --color-ink: #191614;
+      --color-inverse: #FAF7F0;
+      --color-muted: #746B60;
+      --color-accent: #B84A27;
+      --color-good: #246E53;
+      --color-cobalt: #183668;
+      --color-hero: #183668;
+    }
+    @variant dark {
+      --color-screen: #101218;
+      --color-card: #171A23;
+      --color-well: #101218;
+      --color-hairline: #262A36;
+      --color-ink: #F2ECE1;
+      --color-inverse: #101218;
+      --color-muted: #A8A29E;
+      --color-accent: #DC6740;
+      --color-good: #41A37D;
+      --color-cobalt: #608CE0;
+      --color-hero: #151D2F;
+    }
+  }
+}

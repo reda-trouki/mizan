@@ -34,6 +34,6 @@ src/global.css   Uniwind theme: light and dark colors, fonts
   development build (`npx expo run:android` or `npx expo run:ios`). iOS allows 64 pending
   reminders per app; extras are dropped.
 
-## Before publishing
+<!-- ## Before publishing
 
-Change `com.example.mizan` in `app.json` to your own identifier and replace the icons in `assets/`.
+Change `com.example.mizan` in `app.json` to your own identifier and replace the icons in `assets/`. -->
