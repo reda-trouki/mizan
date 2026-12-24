@@ -2,6 +2,8 @@
 
 Habit tracker built with Expo SDK 58, Expo Router and Uniwind (Tailwind v4 for React Native).
 
+<img src="/docs/images/mizan-app.png" alt="app screens" />
+
 ## Run
 
 Needs Node 22.13 or newer.
